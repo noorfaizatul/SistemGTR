@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Gambar bangunan MPJ -->
+    <item>
+        <bitmap
+            android:src="@drawable/mpjbg"
+            android:gravity="fill" />
+    </item>
+
+    <!-- Lapisan cream lutsinar -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#D9F5EFE6" />
+        </shape>
+    </item>
+
+</layer-list>

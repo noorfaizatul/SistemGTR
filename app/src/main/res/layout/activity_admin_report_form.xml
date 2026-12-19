@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_homepage"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+        <!-- HEADER APLIKASI -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/txtBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:gravity="center"
+                android:text="‹"
+                android:textSize="36sp"
+                android:textColor="@color/mpj_green"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@drawable/logo"
+                android:scaleType="fitCenter"
+                android:contentDescription="Logo MPJ"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MAJLIS PERBANDARAN JASIN"
+                    android:textColor="@color/mpj_green"
+                    android:textStyle="bold"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sistem GTR"
+                    android:textColor="@color/mpj_grey"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- TAJUK RASMI LAPORAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MAJLIS PERBANDARAN JASIN"
+            android:textColor="#356B45"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LAPORAN GOTONG-ROYONG / GERAK TUMPUAN"
+            android:textColor="#356B45"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+
+
+
+        <!-- MAKLUMAT PROGRAM -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/report_card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                style="@style/ReportSection"
+                android:text="MAKLUMAT PROGRAM"/>
+
+            <EditText
+                android:id="@+id/edtReportDate"
+                style="@style/ReportInput"
+                android:hint="Tarikh"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/edtReportTime"
+                    style="@style/ReportInput"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:hint="Masa mula"/>
+
+                <EditText
+                    android:id="@+id/edtReportEndTime"
+                    style="@style/ReportInput"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:hint="Hingga"/>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/edtReportPlace"
+                style="@style/ReportInput"
+                android:hint="Tempat"/>
+
+            <EditText
+                android:id="@+id/edtReportOrganizer"
+                style="@style/ReportInput"
+                android:hint="Penganjur"/>
+
+            <EditText
+                android:id="@+id/edtReportCouncilMember"
+                style="@style/ReportInput"
+                android:hint="Ahli Majlis"/>
+
+        </LinearLayout>
+
+
+        <!-- PENGLIBATAN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/report_card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                style="@style/ReportSection"
+                android:text="PENGLIBATAN"/>
+
+            <EditText
+                android:id="@+id/edtStaffMPJ"
+                style="@style/ReportInput"
+                android:hint="Tenaga Kerja MPJ"
+                android:inputType="number"/>
+
+            <EditText
+                android:id="@+id/edtStaffJKKK"
+                style="@style/ReportInput"
+                android:hint="JKKK"
+                android:inputType="number"/>
+
+            <EditText
+                android:id="@+id/edtStaffSWM"
+                style="@style/ReportInput"
+                android:hint="SWM"
+                android:inputType="number"/>
+
+            <EditText
+                android:id="@+id/edtOtherAgencies"
+                style="@style/ReportInput"
+                android:hint="Lain-lain Agensi (nama agensi)"/>
+
+            <EditText
+                android:id="@+id/edtStaffOther"
+                style="@style/ReportInput"
+                android:hint="Jumlah tenaga kerja lain-lain agensi"
+                android:inputType="number"/>
+
+        </LinearLayout>
+
+
+        <!-- KERJA DILAKSANAKAN -->
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/report_card_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            style="@style/ReportSection"
+            android:text="KERJA-KERJA YANG DILAKSANAKAN"/>
+
+        <TextView
+            android:text="Tandakan kerja yang selesai atau tidak selesai dan masukkan kuantiti."
+            android:textColor="#6F4E37"
+            android:textSize="13sp"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- PEMOTONGAN RUMPUT -->
+        <TextView style="@style/ReportTaskTitle"
+            android:text="Pemotongan Rumput"/>
+
+        <CheckBox
+            android:id="@+id/chkGrassDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selesai"/>
+
+        <CheckBox
+            android:id="@+id/chkGrassNotDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tidak Selesai"/>
+
+        <EditText
+            android:id="@+id/edtGrassQuantity"
+            style="@style/ReportInput"
+            android:hint="Kuantiti"/>
+
+        <!-- PENGOREKAN LONGKANG -->
+        <TextView style="@style/ReportTaskTitle"
+            android:text="Pengorekan Longkang"/>
+
+        <CheckBox
+            android:id="@+id/chkDrainDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selesai"/>
+
+        <CheckBox
+            android:id="@+id/chkDrainNotDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tidak Selesai"/>
+
+        <EditText
+            android:id="@+id/edtDrainQuantity"
+            style="@style/ReportInput"
+            android:hint="Kuantiti"/>
+
+        <!-- PENEBANGAN POKOK -->
+        <TextView style="@style/ReportTaskTitle"
+            android:text="Penebangan Pokok"/>
+
+        <CheckBox
+            android:id="@+id/chkTreeDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selesai"/>
+
+        <CheckBox
+            android:id="@+id/chkTreeNotDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tidak Selesai"/>
+
+        <EditText
+            android:id="@+id/edtTreeQuantity"
+            style="@style/ReportInput"
+            android:hint="Kuantiti"/>
+
+        <!-- PEMBUANGAN SAMPAH -->
+        <TextView style="@style/ReportTaskTitle"
+            android:text="Pembuangan Sampah"/>
+
+        <CheckBox
+            android:id="@+id/chkWasteDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selesai"/>
+
+        <CheckBox
+            android:id="@+id/chkWasteNotDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tidak Selesai"/>
+
+        <EditText
+            android:id="@+id/edtWasteQuantity"
+            style="@style/ReportInput"
+            android:hint="Kuantiti"/>
+
+        <!-- PEMBERSIHAN SAMPAH SARAP -->
+        <TextView style="@style/ReportTaskTitle"
+            android:text="Pembersihan Sampah Sarap"/>
+
+        <CheckBox
+            android:id="@+id/chkRubbishDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selesai"/>
+
+        <CheckBox
+            android:id="@+id/chkRubbishNotDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tidak Selesai"/>
+
+        <EditText
+            android:id="@+id/edtRubbishQuantity"
+            style="@style/ReportInput"
+            android:hint="Kuantiti"/>
+
+        <!-- PEMBERSIHAN KAWASAN -->
+        <TextView style="@style/ReportTaskTitle"
+            android:text="Pembersihan Kawasan"/>
+
+        <CheckBox
+            android:id="@+id/chkAreaDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selesai"/>
+
+        <CheckBox
+            android:id="@+id/chkAreaNotDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tidak Selesai"/>
+
+        <EditText
+            android:id="@+id/edtAreaQuantity"
+            style="@style/ReportInput"
+            android:hint="Kuantiti"/>
+
+        <!-- LAIN-LAIN KERJA -->
+        <TextView style="@style/ReportTaskTitle"
+            android:text="Lain-lain Kerja"/>
+
+        <EditText
+            android:id="@+id/edtOtherWork"
+            style="@style/ReportInput"
+            android:hint="Nyatakan kerja lain"/>
+
+        <CheckBox
+            android:id="@+id/chkOtherWorkDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selesai"/>
+
+        <CheckBox
+            android:id="@+id/chkOtherWorkNotDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tidak Selesai"/>
+
+        <EditText
+            android:id="@+id/edtOtherWorkQuantity"
+            style="@style/ReportInput"
+            android:hint="Kuantiti"/>
+
+        </LinearLayout>
+
+        <!-- SYOR TINDAKAN SUSULAN -->
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/report_card_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            style="@style/ReportSection"
+            android:text="SYOR TINDAKAN SUSULAN"/>
+
+        <EditText
+            android:id="@+id/edtFollowUp"
+            style="@style/ReportInput"
+            android:hint="Syor tindakan susulan"
+            android:minLines="4"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <EditText
+            android:id="@+id/edtFollowUpDate"
+            style="@style/ReportInput"
+            android:hint="Tarikh"/>
+
+        </LinearLayout>
+
+        <!-- ULASAN DAN PERAKUAN -->
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/report_card_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            style="@style/ReportSection"
+            android:text="ULASAN &amp; PERAKUAN"/>
+
+        <EditText
+            android:id="@+id/edtRemarks"
+            style="@style/ReportInput"
+            android:hint="Ulasan dan perakuan"
+            android:minLines="4"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <EditText
+            android:id="@+id/edtRemarksDate"
+            style="@style/ReportInput"
+            android:hint="Tarikh"/>
+
+        </LinearLayout>
+
+        <!-- BUTANG -->
+        <Button
+            android:id="@+id/btnSaveDraft"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Draf"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D98C4A"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnSubmitReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Laporan"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#356B45"
+            android:layout_marginTop="8dp"/>
+        <Button
+            android:id="@+id/btnPrintReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cetak Laporan"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6F4E37"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

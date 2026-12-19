@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Sistem GTR</string>
+
+    <string-array name="dun_list">
+        <item>-- Pilih Kawasan DUN --</item>
+        <item>Asahan</item>
+        <item>Rim</item>
+        <item>Bemban</item>
+        <item>Merlimau</item>
+        <item>Sungai Rambai</item>
+        <item>Serkam</item>
+    </string-array>
+
+
+    <string-array name="ahli_majlis_list">
+        <item>-- Pilih Ahli Majlis --</item>
+        <item>YBrs. Tuan Muhammad Zahiruddin bin Mohd Zahari</item>
+        <item>YBhg. Datuk Rahizi bin Ranom</item>
+        <item>Ketua Polis Daerah</item>
+        <item>Tuan Ir Khairil Hafiz bin Yahya</item>
+        <item>Clr. Puan Siti Aishah binti Haron</item>
+        <item>Clr. Encik Mohd Hisam bin A. Rahim</item>
+        <item>Clr. Tuan Haji Zainal bin Kadir</item>
+        <item>Clr. Encik Sulaiman bin Othman</item>
+        <item>Clr. Encik Lai Tian Pin</item>
+        <item>Clr. Encik Balasaravanan a/l Sundararaju</item>
+        <item>Clr. Dr. Muhammad Solehin bin Salleh</item>
+        <item>Clr. Encik Raveechandran a/l P Thiruppathy</item>
+        <item>Clr. Encik Zulkifli bin Kalil</item>
+        <item>Clr. Encik Samat bin Majid</item>
+        <item>Clr. Encik Sivakumar a/l Moddaiandy</item>
+        <item>Clr. Puan Asmah binti Hj. Sulaiman</item>
+        <item>Clr. Puan Roszita binti Derus</item>
+        <item>Clr. Encik Irwan Shah bin Bangsawan</item>
+        <item>Clr. Puan Sarimah binti Katimin</item>
+        <item>Clr. Encik Ab Shukur bin Atan</item>
+        <item>Clr. Encik Muhamad Hakimi bin Mokhtar</item>
+        <item>Clr. Encik Azizol bin Pet</item>
+        <item>Clr. Encik Pua Kim Chong</item>
+        <item>Clr. Encik Zaini bin Muhamad</item>
+    </string-array>
+
+
+</resources>

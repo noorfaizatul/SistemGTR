@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sidebarRoot"
+    android:layout_width="280dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5EFE6"
+    android:elevation="12dp"
+    android:padding="16dp">
+
+    <!-- Sidebar Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#356B45">
+
+        <ImageView
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:src="@drawable/logo"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo MPJ"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SISTEM GTR"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Majlis Perbandaran Jasin"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Menu Utama -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MENU UTAMA"
+        android:textColor="#6F4E37"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/menuHome"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Utama"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <TextView
+        android:id="@+id/menuPermohonan"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Buat Permohonan"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <TextView
+        android:id="@+id/menuStatus"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Semak Status"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <TextView
+        android:id="@+id/menuMaklumatSistem"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Maklumat Sistem"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <TextView
+        android:id="@+id/menuAbout"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Tentang Aplikasi"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <!-- RUANG KOSONG -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#D6C8B8"/>
+
+    <!-- Admin Login -->
+    <TextView
+        android:id="@+id/menuAdminLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="35dp"
+        android:text="Log Masuk Admin"
+        android:textColor="#356B45"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</LinearLayout>

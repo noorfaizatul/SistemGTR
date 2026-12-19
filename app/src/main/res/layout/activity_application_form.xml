@@ -1,0 +1,611 @@
+<FrameLayout
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="@drawable/bg_homepage">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:gravity="center"
+                android:text="‹"
+                android:textSize="36sp"
+                android:textColor="@color/mpj_green"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@drawable/logo"
+                android:scaleType="fitCenter"
+                android:contentDescription="Logo MPJ"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MAJLIS PERBANDARAN JASIN"
+                    android:textColor="@color/mpj_green"
+                    android:textStyle="bold"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sistem GTR"
+                    android:textColor="@color/mpj_grey"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Borang Permohonan"
+            android:textColor="@color/mpj_green"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Sila lengkapkan maklumat permohonan gotong-royong."
+            android:textColor="@color/mpj_text"
+            android:textSize="16sp"/>
+
+        <!-- Applicant Category -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_info_card">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kategori Pemohon"
+                android:textColor="@color/mpj_grey"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:id="@+id/txtApplicantCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Kategori"
+                android:textColor="@color/mpj_green"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- Kawasan DUN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Kawasan (DUN) *"
+            android:textColor="@color/mpj_text"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <Spinner
+            android:id="@+id/spinnerArea"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_info_card"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"/>
+
+
+        <!-- Nama Pemohon -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Nama Pemohon *"
+            android:textColor="@color/mpj_text"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <EditText
+            android:id="@+id/etApplicantName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_info_card"
+            android:padding="12dp"
+            android:hint="Masukkan nama pemohon"
+            android:textSize="14sp"
+            android:inputType="textCapWords"/>
+
+
+        <!-- Jawatan -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Jawatan *"
+            android:textColor="@color/mpj_text"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <EditText
+            android:id="@+id/etPosition"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_info_card"
+            android:padding="12dp"
+            android:hint="Masukkan jawatan"
+            android:textSize="14sp"
+            android:inputType="textCapWords"/>
+
+        <!-- No. Telefon -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="No. Telefon *"
+            android:textColor="@color/mpj_text"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_info_card"
+            android:padding="12dp"
+            android:hint="Contoh: 0123456789"
+            android:textSize="14sp"
+            android:inputType="phone"/>
+
+        <!-- Email -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Email *"
+            android:textColor="@color/mpj_text"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_info_card"
+            android:padding="12dp"
+            android:hint="Contoh: nama@email.com"
+            android:textSize="14sp"
+            android:inputType="textEmailAddress"/>
+
+
+        <!-- Ahli Majlis Kawasan (Orang Awam sahaja) -->
+        <TextView
+            android:id="@+id/lblAhliMajlis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Ahli Majlis Kawasan *"
+            android:textColor="@color/mpj_text"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:visibility="gone"/>
+
+        <Spinner
+            android:id="@+id/spinnerAhliMajlis"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_info_card"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:visibility="gone"/>
+
+
+        <!-- Catatan / Keperluan -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Catatan / Keperluan"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:hint="Nyatakan keperluan peralatan, jentera atau permintaan tambahan bagi aktiviti gotong-royong (jika ada)"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="@drawable/bg_info_card"
+            android:gravity="top|start"
+            android:hint="Nyatakan catatan atau keperluan tambahan..."
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/mpj_text"
+            android:textColorHint="@color/mpj_grey"
+            android:textSize="14sp" />
+
+
+        <!-- Section: Maklumat Aktiviti -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MAKLUMAT AKTIVITI GOTONG-ROYONG"
+            android:textColor="@color/mpj_dark_green"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sila lengkapkan maklumat aktiviti gotong-royong yang ingin dijalankan."
+            android:textColor="@color/mpj_grey"
+            android:textSize="13sp"
+            android:layout_marginBottom="12dp" />
+
+
+
+        <!-- Jenis Kerja -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jenis Kerja"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_info_card"
+            android:padding="12dp">
+
+            <CheckBox
+                android:id="@+id/cbPembersihanAwam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pembersihan Awam / Kawasan"
+                android:textColor="@color/mpj_text"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cbCantasanPokok"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cantasan / Penebangan Pokok"
+                android:textColor="@color/mpj_text"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cbPembersihanTanah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pembersihan Tanah Lapang"
+                android:textColor="@color/mpj_text"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cbGerakTumpu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gerak Tumpu / Operasi Bersama Agensi Luar"
+                android:textColor="@color/mpj_text"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cbAduanBencana"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aduan / Bencana Alam"
+                android:textColor="@color/mpj_text"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Lokasi Gotong-Royong -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lokasi Gotong-Royong"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etActivityLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="55dp"
+            android:background="@drawable/bg_info_card"
+            android:hint="Contoh: Taman Merlimau Baru"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/mpj_text"
+            android:textColorHint="@color/mpj_grey"
+            android:textSize="14sp" />
+
+
+        <!-- Tempat Berkumpul -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tempat Berkumpul"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etMeetingPlace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="55dp"
+            android:background="@drawable/bg_info_card"
+            android:hint="Contoh: Dewan Orang Ramai Merlimau"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/mpj_text"
+            android:textColorHint="@color/mpj_grey"
+            android:textSize="14sp" />
+
+
+        <!-- Tarikh Gotong-Royong -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tarikh Gotong-Royong"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etActivityDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="55dp"
+            android:background="@drawable/bg_info_card"
+            android:hint="Pilih tarikh gotong-royong"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+            android:textColor="@color/mpj_text"
+            android:textColorHint="@color/mpj_grey"
+            android:textSize="14sp" />
+
+
+        <!-- Masa Mula -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Masa Mula"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etStartTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="55dp"
+            android:background="@drawable/bg_info_card"
+            android:hint="Pilih masa mula"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:drawableEnd="@android:drawable/ic_menu_recent_history"
+            android:textColor="@color/mpj_text"
+            android:textColorHint="@color/mpj_grey"
+            android:textSize="14sp" />
+
+        <!-- Masa Tamat -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Masa Tamat"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etEndTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="55dp"
+            android:background="@drawable/bg_info_card"
+            android:hint="Pilih masa tamat"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:drawableEnd="@android:drawable/ic_menu_recent_history"
+            android:textColor="@color/mpj_text"
+            android:textColorHint="@color/mpj_grey"
+            android:textSize="14sp" />
+
+
+        <!-- Bilangan Peserta -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bilangan Peserta"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etParticipantCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="55dp"
+            android:background="@drawable/bg_info_card"
+            android:hint="Contoh: 30"
+            android:inputType="number"
+            android:padding="12dp"
+            android:textColor="@color/mpj_text"
+            android:textColorHint="@color/mpj_grey"
+            android:textSize="14sp" />
+
+
+        <!-- Lampiran -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lampiran (Optional)"
+            android:textColor="@color/mpj_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Muat naik dokumen atau gambar berkaitan (PDF, JPG, PNG, DOC). Maksimum 5MB."
+            android:textColor="@color/mpj_grey"
+            android:textSize="12sp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_info_card"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_upload"
+                android:contentDescription="Lampiran" />
+
+            <TextView
+                android:id="@+id/txtAttachment"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text="Tiada fail dipilih"
+                android:textColor="@color/mpj_grey"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnChooseFile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pilih Fail"
+                app:backgroundTint="#356B45"
+                android:textAllCaps="false" />
+
+        </LinearLayout>
+
+
+
+        <!-- Butang Hantar Permohonan -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="24dp"
+            android:text="HANTAR PERMOHONAN"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#356B45"
+            app:cornerRadius="12dp"
+            app:strokeWidth="0dp" />
+
+        <!-- Butang Reset Borang -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="24dp"
+            android:text="RESET BORANG"
+            android:textColor="#356B45"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#FFFFFF"
+            app:cornerRadius="12dp"
+            app:strokeColor="#356B45"
+            app:strokeWidth="1dp" />
+
+
+    </LinearLayout>
+</ScrollView>
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPanduan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|end"
+        android:layout_margin="16dp"
+        android:text="Panduan"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="13sp"
+        android:drawableStart="@android:drawable/ic_menu_info_details"
+        android:drawablePadding="6dp"
+        app:backgroundTint="#356B45"
+        app:cornerRadius="28dp" />
+
+</FrameLayout>

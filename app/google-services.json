@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "791260703934",
+    "firebase_url": "https://lab7a-faizatul-dec25-default-rtdb.firebaseio.com",
+    "project_id": "lab7a-faizatul-dec25",
+    "storage_bucket": "lab7a-faizatul-dec25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791260703934:android:d9d5718b2629c3139002ef",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_faizatul_dec25"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxHUf3WGc0sKAhO54_iSRav_D5GmEliaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791260703934:android:6d964e8dd1b17f8a9002ef",
+        "android_client_info": {
+          "package_name": "com.example.sistemgtr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxHUf3WGc0sKAhO54_iSRav_D5GmEliaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

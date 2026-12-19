@@ -1,0 +1,199 @@
+
+{
+  "guides": {
+    "ahliMajlisGuide": {
+      "1": {
+        "bil": "1",
+        "nama": "YBrs Tuan Muhammad Zahiruddin bin Mohd Zahari",
+        "jawatan": "Yang Dipertua",
+        "alamat": "Majlis Perbandaran Jasin, Vista Alamanda 77000 Jasin, Melaka",
+        "telefon": "019-2690852",
+        "kawasan": "Seluruh Perbandaran Jasin"
+      },
+      "2": {
+        "bil": "2",
+        "nama": "YBhg. Datuk Rahizi bin Ranom",
+        "jawatan": "Pegawai Daerah dan Tanah Jasin",
+        "alamat": "Pejabat Daerah dan Tanah Jasin, 77000 Jasin, Melaka",
+        "telefon": "013-374 0103",
+        "kawasan": "Seluruh Perbandaran Jasin (EX-officio)"
+      },
+      "3": {
+        "bil": "3",
+        "nama": "-",
+        "jawatan": "Ketua Polis Daerah",
+        "alamat": "Ibu Pejabat Polis Daerah Jasin, 77000 Jasin, Melaka",
+        "telefon": "-",
+        "kawasan": "Seluruh Perbandaran Jasin (EX-officio)"
+      },
+      "4": {
+        "bil": "4",
+        "nama": "Tuan Ir Khairil Hafiz bin Yahya",
+        "jawatan": "Jurutera Daerah",
+        "alamat": "Jabatan Kerja Raya Daerah Jasin, 77000 Jasin, Melaka",
+        "telefon": "012-211 7606",
+        "kawasan": "Seluruh Perbandaran Jasin (EX-officio)"
+      },
+      "5": {
+        "bil": "5",
+        "nama": "Clr. Puan Siti Aishah binti Haron",
+        "jawatan": "Unit Kerajaan Tempatan",
+        "alamat": "Jabatan Ketua Menteri Melaka, Seri Negeri, Ayer Keroh, Melaka",
+        "telefon": "012-9730085",
+        "kawasan": "Seluruh Perbandaran Jasin (EX-officio)"
+      },
+      "6": {
+        "bil": "6",
+        "nama": "Clr. Encik Mohd Hisam bin A. Rahim",
+        "jawatan": "Ketua Whip",
+        "alamat": "JA 6939 Taman Muhibbah Fasa 3, 77300 Merlimau, Melaka",
+        "telefon": "019-666 9653",
+        "kawasan": "Taman Merlimau Baru; Taman Merlimau Indah; Taman Deretan; Taman Merlimau Megah; Taman Merlimau Utama; Taman Merlimau Maju; Taman Harmoni (Fasa 1 - 3); Taman Muhibbah (Fasa 1 - 16); Taman Merlimau Permai; Taman Pesona; Taman Merlimau Gemilang"
+      },
+      "7": {
+        "bil": "7",
+        "nama": "Clr. Tuan Haji Zainal bin Kadir",
+        "jawatan": "Timbalan Ketua Whip",
+        "alamat": "Lot. 4631 Kesang Jaya, Jalan Ayer Panas, 77000 Jasin, Melaka",
+        "telefon": "012-618 5103",
+        "kawasan": "Taman Jasin Perdana (Fasa 1 & 2); Taman Jasin Bestari (Seksyen 1 - 6); Taman Bemban Height; Taman Megah; Taman Damai; Taman Kesang Indah (Fasa 1 & 2); Taman Kesang Damai; Bandar Jasin Bestari; Bandar Botani Parkland"
+      },
+      "8": {
+        "bil": "8",
+        "nama": "Clr. Encik Sulaiman bin Othman",
+        "jawatan": "Setiausaha",
+        "alamat": "JB 1865, Jalan NB5, Taman Nyalas Baru, 77100 Asahan, Melaka",
+        "telefon": "013-691 7902",
+        "kawasan": "Taman Selandar Indah; Taman Seri Selandar; Taman Pelangi; Taman Selandar Jaya"
+      },
+      "9": {
+        "bil": "9",
+        "nama": "Clr. Encik Lai Tian Pin",
+        "jawatan": "-",
+        "alamat": "JB 8889, Batu 13 ½ Solok Bemban, 77200 Bemban, Melaka",
+        "telefon": "012-626 6667",
+        "kawasan": "Taman Desa Seri Merbau; Taman Seri Indah; Taman Seri Merbau Perdana; Taman Merbau Jaya; Taman Merbau Lestari; Taman Mayang; Taman Mayang Baru"
+      },
+      "10": {
+        "bil": "10",
+        "nama": "Clr. Encik Balasaravanan a/l Sundararaju",
+        "jawatan": "-",
+        "alamat": "Bt 21 ½ Kampung Kesang Tua, 77000 Jasin, Melaka",
+        "telefon": "016-641 6686",
+        "kawasan": "Taman Desa Kesang; Taman Kesang Pajak; Taman Kesang Ria, Kesang Pajak; Rumah Awam Pondok Kempas; Taman Puncak Selandar; Bandar Baru Jasin"
+      },
+      "11": {
+        "bil": "11",
+        "nama": "Clr. Dr. Muhammad Solehin bin Salleh",
+        "jawatan": "-",
+        "alamat": "No. JC 1621, Jalan Debunga 3/1, Taman Debunga, Merlimau 77300 Melaka",
+        "telefon": "010-4645189",
+        "kawasan": "Taman Maju (Fasa 1-7); Kawasan Perindustrian Kecil Dan Sederhana Taman Maju; Perindustrian Jasin"
+      },
+      "12": {
+        "bil": "12",
+        "nama": "Clr. Encik Raveechandran a/l P Thiruppathy",
+        "jawatan": "-",
+        "alamat": "JB 802, Jalan TBU 10, Jalan Bemban Utama, 77200 Bemban, Melaka",
+        "telefon": "010-4325899",
+        "kawasan": "Taman Sri Jasin; Taman Bahagia (Fasa 1&2); Taman Teman; Taman Teman Indah; Taman Mekar Jaya; Taman Ayer Barok"
+      },
+      "13": {
+        "bil": "13",
+        "nama": "Clr. Encik Zulkifli bin Kalil",
+        "jawatan": "-",
+        "alamat": "JB 8886 Taman Rim Baru 2, Jalan Rim Baru 2, 77000 Jasin, Melaka",
+        "telefon": "019-686 9719",
+        "kawasan": "Taman Sin Ban Bee; Taman Mesra Rim (Fasa 1&2); Taman Desa Rim; Bandar Baru Jasin; Taman Kasturi; Taman Lipat Kajang Perdana; Rumah Awam Simpang Kerayong"
+      },
+      "14": {
+        "bil": "14",
+        "nama": "Clr. Encik Samat bin Majid",
+        "jawatan": "-",
+        "alamat": "JB 3959 Lorong 8, Taman Kelubi Damai, 77000 Jasin, Melaka",
+        "telefon": "011-2325 0900",
+        "kawasan": "Taman Seri Kemendor; Taman Seri Kelubi (Fasa 1&2); Taman Kelubi Idaman; Taman Kelubi Damai; Taman Suria Kelubi; Pekan Chin Chin; Taman Seri ChinChin; Taman Chenderawasih; Taman Hjh. Yon; Taman Cahaya Chohong; Taman Kenangan; Taman Permata; Taman Jasin Height (Fasa 1 & 2)"
+      },
+      "15": {
+        "bil": "15",
+        "nama": "Clr. Encik Sivakumar a/l Moddaiandy",
+        "jawatan": "-",
+        "alamat": "JA 9890 Jalan Seri Kelubi, Taman Kelubi Damai, 77000 Jasin, Melaka",
+        "telefon": "011-33059872",
+        "kawasan": "Taman Rim Mutiara; Taman Jarim Jaya; Taman Bekoh Jaya; Taman Simpang Bekoh Indah; Pekan Simpang Bekoh"
+      },
+      "16": {
+        "bil": "16",
+        "nama": "Clr. Puan Asmah binti Hj. Sulaiman",
+        "jawatan": "-",
+        "alamat": "KM 13, Kg Bukit Tembakau, Umbai, 77300 Merlimau, Melaka",
+        "telefon": "017-3309 211",
+        "kawasan": "Taman Umbai Permai; Taman Umbai Sentosa; Taman Balkis; Taman Umbai Setia; Taman Bukit Tembakau; Taman Umbai Impian; Taman Umbai Jaya; Pekan Umbai"
+      },
+      "17": {
+        "bil": "17",
+        "nama": "Clr. Puan Roszita binti Derus",
+        "jawatan": "-",
+        "alamat": "92 A Jalan Bukit Tembakau, Pekan Umbai, 77300 Merlimau, Melaka",
+        "telefon": "019-657 0480",
+        "kawasan": "Taman Datuk Abdul Aziz (Fasa 1-3); Taman Pulai Indah (Fasa 1 & 2); Taman Pahlawan; Taman Pulai Jaya; Taman Pulai Permai"
+      },
+      "18": {
+        "bil": "18",
+        "nama": "Clr. Encik Irwan Shah bin Bangsawan",
+        "jawatan": "-",
+        "alamat": "KM 20 Kampung Tedong Pekan, 77300 Merlimau, Melaka",
+        "telefon": "013-678 9271",
+        "kawasan": "Taman Serkam Jaya; Taman Serkam Maju; Taman Serkam Indah; Taman Serkam Ria; Taman Seri Serkam; Taman Serkam Baru; Serkam Halal Hub"
+      },
+      "19": {
+        "bil": "19",
+        "nama": "Clr. Puan Sarimah binti Katimin",
+        "jawatan": "-",
+        "alamat": "KM 32, Kg. Pantai Penghulu Benteng, 77400 Sungai Rambai, Melaka",
+        "telefon": "017-707 1397",
+        "kawasan": "Taman Seri Suria; Taman Cempaka; Taman Sungai Rambai Putra; Taman Seri Rambai 1 & 2; Taman Sungai Rambai Perdana; Taman Desa Sungai Rambai; Taman Sungai Rambai Permata; Taman Sungai Rambai; Taman Lagenda; Taman Anggerik"
+      },
+      "20": {
+        "bil": "20",
+        "nama": "Clr. Encik Ab Shukur bin Atan",
+        "jawatan": "-",
+        "alamat": "KM 23 Jalan Parit Perawas, 77400 Sungai Rambai, Melaka",
+        "telefon": "011-1199 0472",
+        "kawasan": "Taman Batu Gajah Pasir; Taman Batu Gajah Bakti; Taman Sebatu Putra; Taman Sebatu Indah; Taman Sebatu Idaman; Taman Seri Batu Gajah; Taman Seri Pertam; Taman Tasek Permai"
+      },
+      "21": {
+        "bil": "21",
+        "nama": "Clr. Encik Muhamad Hakimi bin Mokhtar",
+        "jawatan": "-",
+        "alamat": "No.19 Jalan BKD 5E, Taman Bukit Katil Damai, Bukit Katil 75450, Melaka",
+        "telefon": "017-6276595",
+        "kawasan": "Taman Mutiara & Taman Mutiara Fasa 1b; Taman Jaya Fasa 1&2 Parit Putat; Taman Sungai Rambai Indah; Taman Warisan; Taman Sungai Rambai Jaya; Taman Sungai Rambai Setia; Taman Sungai Rambai Permai"
+      },
+      "22": {
+        "bil": "22",
+        "nama": "Clr. Encik Azizol bin Pet",
+        "jawatan": "-",
+        "alamat": "No. 23, KM 23, Jalan Telok Baruh 8, Jalan Batu Gajah, 77300 Merlimau, Melaka",
+        "telefon": "019-632 4442",
+        "kawasan": "Taman Merlimau Timur; Taman Rakyat; Taman Merlimau Sentosa; Taman Merlimau Perdana; Taman Merlimau Megah; Taman Merlimau Emas; Taman Seri Merlimau; Taman Merlimau Emas Seksyen 2; Taman Maju Jaya; Taman Dato Nawar; Taman Merlimau Pasir; IKS Merlimau"
+      },
+      "23": {
+        "bil": "23",
+        "nama": "Clr. Encik Pua Kim Chong",
+        "jawatan": "-",
+        "alamat": "J 6569 Taman Sri Merlimau, Jalan Batu Gajah Pasir, 77300 Merlimau, Melaka",
+        "telefon": "018-388 3738",
+        "kawasan": "Taman Ayer Merbau; Taman Asia Selatan; Taman Merbau Indah; Taman Mayang Lestari; Taman Lipat Kajang Impian; Taman Makmur Bahagia; Taman Bandar Baru Merlimau Utara; Taman Merlimau Bestari; Taman Muhibbah Utama; Taman Merlimau Utara; Perindustrian Merlimau"
+      },
+      "24": {
+        "bil": "24",
+        "nama": "Clr. Encik Zaini bin Muhamad",
+        "jawatan": "-",
+        "alamat": "JB 8042 Taman Merlimau Utama, Jalan Jasin, Merlimau, 77300 Merlimau, Melaka",
+        "telefon": "016-739 2023",
+        "kawasan": "Taman Deretan; Taman Mewah; Taman Merlimau Indah; Taman Merlimau Baru; Taman Debunga; Taman Panglima Pak; Taman Seri Sempang; Taman Sempang Bestari; Taman Sejati; Taman Pitis; Taman Merlimau Jaya; Taman Makmur"
+      }
+    }
+  }
+}

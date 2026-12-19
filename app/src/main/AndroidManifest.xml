@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/splash"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SistemGTR"
+        tools:targetApi="31">
+        <activity
+            android:name=".admin.AdminEquipmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminMachineryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.ApplicationDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminApplicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".publicuser.ConfirmationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".publicuser.CheckStatusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".publicuser.ReviewApplicationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".publicuser.ApplicationFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".publicuser.CategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminReportsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminReportFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".admin.AdminLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminProfileActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

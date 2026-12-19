@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/adminSidebarRoot"
+    android:layout_width="280dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5EFE6"
+    android:elevation="12dp"
+    android:padding="16dp">
+
+    <!-- Sidebar Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#356B45">
+
+        <ImageView
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:src="@drawable/logo"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo MPJ"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SISTEM GTR"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Majlis Perbandaran Jasin"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- TAJUK MENU -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MENU UTAMA"
+        android:textColor="#6F4E37"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- DASHBOARD -->
+    <TextView
+        android:id="@+id/adminMenuDashboard"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Dashboard"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"/>
+
+    <!-- PERMOHONAN -->
+    <TextView
+        android:id="@+id/adminMenuApplications"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Senarai Permohonan"
+        android:textColor="#356B45"
+        android:textSize="15sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"/>
+
+    <!-- INVENTORI JENTERA -->
+    <TextView
+        android:id="@+id/adminMenuInventoryMachinery"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Inventori Jentera"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"/>
+
+    <!-- INVENTORI PERALATAN -->
+    <TextView
+        android:id="@+id/adminMenuInventoryEquipment"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Inventori Peralatan"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"/>
+
+    <!-- LAPORAN -->
+    <TextView
+        android:id="@+id/adminMenuReports"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Laporan Gotong-Royong"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"/>
+
+    <!-- PROFIL -->
+    <TextView
+        android:id="@+id/adminMenuProfile"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Profil Admin"
+        android:textColor="#356B45"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"/>
+
+    <!-- RUANG KOSONG -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#D6C8B8"/>
+
+    <!-- LOG KELUAR -->
+    <TextView
+        android:id="@+id/adminMenuLogout"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Log Keluar"
+        android:textColor="#B7473A"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"/>
+
+</LinearLayout>

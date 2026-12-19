@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_homepage"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER SAMA SEPERTI APPLICATION FORM -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/btnDetailsBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:gravity="center"
+                android:text="‹"
+                android:textSize="36sp"
+                android:textColor="@color/mpj_green"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@drawable/logo"
+                android:scaleType="fitCenter"
+                android:contentDescription="Logo MPJ"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MAJLIS PERBANDARAN JASIN"
+                    android:textColor="@color/mpj_green"
+                    android:textStyle="bold"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sistem GTR"
+                    android:textColor="@color/mpj_grey"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- TAJUK HALAMAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Maklumat Permohonan"
+            android:textColor="@color/mpj_green"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Semakan maklumat permohonan gotong-royong."
+            android:textColor="@color/mpj_text"
+            android:textSize="16sp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- NOMBOR RUJUKAN -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#E8F1E9">
+
+            <TextView
+                android:id="@+id/txtDetailsReference"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No. Rujukan: -"
+                android:textColor="#244D35"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:padding="17dp"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- MAKLUMAT PEMOHON -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MAKLUMAT PEMOHON"
+                    android:textColor="#356B45"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Kategori Pemohon: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nama Pemohon: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsPosition"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Jawatan: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No. Telefon: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="E-mel: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsArea"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Kawasan: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsAhliMajlis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ahli Majlis: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"
+                    android:visibility="gone"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsNotes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Catatan: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- BUTIRAN GOTONG-ROYONG -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="BUTIRAN GOTONG-ROYONG"
+                    android:textColor="#356B45"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsWorkTypes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Jenis Kerja: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Lokasi Aktiviti: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsMeetingPlace"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tempat Berkumpul: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tarikh: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsStartTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Masa Mula: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsEndTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Masa Tamat: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsParticipants"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Bilangan Peserta: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsAttachment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Lampiran: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- STATUS PERMOHONAN -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="STATUS PERMOHONAN"
+                    android:textColor="#356B45"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Status: -"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsUpdatedAt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Kemaskini Terakhir: -"
+                    android:textSize="15sp"
+                    android:textColor="#777777"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsAdminNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Catatan Admin: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsMachinery"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Jentera Ditetapkan: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/txtDetailsEquipment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Peralatan Ditetapkan: -"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:padding="10dp"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- TINDAKAN ADMIN -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUpdateApplication"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="15dp"
+            android:text="Kemaskini Permohonan"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#356B45"
+            app:cornerRadius="10dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPrintApplication"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:text="Cetak Borang"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#356B45"
+            app:backgroundTint="#FFFFFF"
+            app:strokeColor="#356B45"
+            app:strokeWidth="1dp"
+            app:cornerRadius="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

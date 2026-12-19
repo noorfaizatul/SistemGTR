@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mpj_green">#356B45</color>
+    <color name="mpj_dark_green">#244A30</color>
+    <color name="mpj_light_green">#E8F0E9</color>
+    <color name="mpj_cream">#F5EFE6</color>
+    <color name="mpj_white">#FFFFFF</color>
+    <color name="mpj_text">#333333</color>
+    <color name="mpj_grey">#777777</color>
+    <color name="mpj_orange">#D98C4A</color>
+</resources>
